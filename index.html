@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>CG Concept paysages</title>
+<meta name="claude:search" content="Site vitrine d'une entreprise de création et d'entretien de jardins. On y découvre cinq métiers dans des fenêtres qui s'ouvrent, le déroulé d'un projet et un formulaire de contact. Vidéo de jardins en plein écran, vert profond, lignes de niveau blanches. Site de paysagiste, landing page.">
+<meta name="description" content="CG Concept, conception et création de paysages : création et entretien de jardins, débroussaillage, élagage, arrosage automatique, maçonnerie paysagère.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f4439">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header id="entete">
+  <a href="#accueil" class="logo"><img src="assets/logo-blanc.svg" alt="CG Concept, conception et création de paysages" width="225" height="86"></a>
+  <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Navigation principale">
+    <a href="#metiers">Nos métiers</a>
+    <a href="#projet">Votre projet</a>
+    <a href="#contact">Contact</a>
+    <a class="tel" href="tel:+33650106768">06 50 10 67 68</a>
+  </nav>
+</header>
+
+<main id="contenu">
+
+  <!-- ACCUEIL : vidéo en arrière-plan. Pour la changer, remplacer assets/hero.mp4 et assets/hero.jpg (image affichée pendant le chargement) -->
+  <section class="hero" id="accueil">
+    <video class="fond" id="film" src="assets/hero.mp4" poster="assets/hero.jpg" autoplay muted loop playsinline aria-hidden="true"></video>
+    <img class="lignes" src="assets/lignes-blanc.svg" alt="">
+    <div class="texte">
+      <h1>Votre jardin, du premier trait au dernier coup de taille</h1>
+      <p>CG Concept dessine, construit et entretient vos espaces verts : plantations, arrosage, murets, allées et tailles.</p>
+      <div class="actions">
+        <a class="bouton" href="#contact">Parler de mon projet</a>
+        <a class="bouton vide" href="#metiers">Voir nos métiers</a>
+      </div>
+    </div>
+    <button id="pause" type="button" aria-label="Arrêter la vidéo"></button>
+  </section>
+
+  <!-- LES CINQ FENÊTRES -->
+  <section class="metiers" id="metiers">
+    <div class="intro">
+      <h2>Cinq métiers pour un même jardin</h2>
+      <p>Un jardin réussi tient à l’accord entre le sol, l’eau, la pierre et les plantes. Nous travaillons sur les cinq à la fois, ou sur un seul si c’est ce qu’il vous faut.</p>
+    </div>
+    <div class="fenetres" id="fenetres">
+
+      <article class="ouverte">
+        <img src="assets/creation.jpg" alt="Jardin de villa avec un arbre taillé en nuages et des massifs éclairés">
+        <h3><button type="button" aria-expanded="true">Création de jardin</button></h3>
+        <div class="detail">
+          <p>Du terrain nu au jardin planté : nous dessinons les volumes, choisissons les végétaux adaptés au sol et à l’exposition, puis nous réalisons.</p>
+          <ul><li>Plan et choix des plantes</li><li>Massifs, haies et arbres</li><li>Gazon et allées</li></ul>
+        </div>
+      </article>
+
+      <article>
+        <img src="assets/entretien.jpg" alt="Jardinier taillant un arbuste à la cisaille">
+        <h3><button type="button" aria-expanded="false">Entretien de jardin</button></h3>
+        <div class="detail">
+          <p>Un passage ponctuel ou un suivi régulier, pour que le jardin reste net en toute saison.</p>
+          <ul><li>Tonte et désherbage</li><li>Taille des haies et arbustes</li><li>Ramassage des feuilles</li></ul>
+        </div>
+      </article>
+
+      <article>
+        <img src="assets/elagage.jpg" alt="Couronne d’un arbre au feuillage clair sur fond de ciel">
+        <h3><button type="button" aria-expanded="false">Débroussaillage et élagage</button></h3>
+        <div class="detail">
+          <p>Nous dégageons les terrains envahis et allégeons les arbres, pour la sécurité comme pour la lumière.</p>
+          <ul><li>Broussailles et friches</li><li>Branches gênantes ou mortes</li><li>Évacuation des déchets verts</li></ul>
+        </div>
+      </article>
+
+      <article>
+        <img src="assets/arrosage.jpg" alt="Massif planté le long d’une allée en dalles">
+        <h3><button type="button" aria-expanded="false">Arrosage automatique</button></h3>
+        <div class="detail">
+          <p>La bonne quantité d’eau, au bon endroit et à la bonne heure, sans avoir à y penser.</p>
+          <ul><li>Goutte-à-goutte pour les massifs</li><li>Arroseurs pour le gazon</li><li>Programmation par zone</li></ul>
+        </div>
+      </article>
+
+      <article>
+        <img src="assets/maconnerie.jpg" alt="Muret et escalier en pierre bordés de lavande">
+        <h3><button type="button" aria-expanded="false">Maçonnerie paysagère</button></h3>
+        <div class="detail">
+          <p>La pierre donne sa structure au jardin : elle retient la terre, trace les chemins et relie les niveaux.</p>
+          <ul><li>Murets et restanques</li><li>Escaliers et bordures</li><li>Dallages et terrasses</li></ul>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- LE PROJET -->
+  <section class="projet" id="projet">
+    <img class="photo" src="assets/allee.jpg" alt="Allée en grandes dalles claires entre graminées et iris, menant à une fontaine en pierre noire">
+    <div class="cote">
+      <h2>Comment naît votre jardin</h2>
+      <ol>
+        <li><h3>On se rencontre sur place</h3><p>Vous nous montrez le terrain et vous nous dites ce que vous voulez y vivre : recevoir, jouer, cultiver, ou ne rien faire.</p></li>
+        <li><h3>On conçoit</h3><p>Circulation, plantations, eau et matériaux sont pensés ensemble, puis chiffrés dans un devis.</p></li>
+        <li><h3>On réalise</h3><p>Terrassement, maçonnerie, arrosage puis plantations, dans l’ordre qui protège le travail déjà fait.</p></li>
+        <li><h3>On entretient, si vous le souhaitez</h3><p>Un jardin change pendant des années. Nous pouvons continuer à l’accompagner.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <img class="lignes" src="assets/lignes-sauge.svg" alt="">
+    <div class="coord">
+      <h2>Parlez-nous de votre extérieur</h2>
+      <p>Le plus simple est d’appeler. Vous pouvez aussi écrire quelques lignes, avec la surface et vos envies.</p>
+      <a class="grand" href="tel:+33650106768">06 50 10 67 68</a>
+      <a class="mail" href="mailto:cgconcept06@gmail.com">cgconcept06@gmail.com</a>
+    </div>
+    <form id="formulaire">
+      <label for="nom">Votre nom</label>
+      <input id="nom" name="nom" autocomplete="name" required>
+      <label for="telephone">Votre téléphone</label>
+      <input id="telephone" name="telephone" type="tel" autocomplete="tel" required>
+      <label for="besoin">Votre besoin</label>
+      <select id="besoin" name="besoin">
+        <option>Création de jardin</option>
+        <option>Entretien de jardin</option>
+        <option>Débroussaillage et élagage</option>
+        <option>Arrosage automatique</option>
+        <option>Maçonnerie paysagère</option>
+        <option>Plusieurs à la fois</option>
+      </select>
+      <label for="message">Votre projet</label>
+      <textarea id="message" name="message" rows="4" required></textarea>
+      <button class="bouton" type="submit">Préparer l’e-mail</button>
+      <p id="retour" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <img src="assets/logo-blanc.svg" alt="CG Concept" width="225" height="86">
+  <p>Création et entretien d’espaces verts, débroussaillage et élagage, arrosage automatique, maçonnerie paysagère</p>
+  <p>© 2026 CG Concept</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
